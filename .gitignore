@@ -10,3 +10,7 @@ build/
 docs/
 *_Design_Doc_*.md
 *_SPEC_*.md
+
+# Local-only files. Never commit.
+CLAUDE.local.md
+TEMPLATE_GUIDE.md
